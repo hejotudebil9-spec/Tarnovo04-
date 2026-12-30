@@ -1,2 +1,2 @@
-# lodz-baluty-game
+Tarnovo04
 gra 
